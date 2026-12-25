@@ -5,7 +5,7 @@
 Count Badges is a Dynamic Action plug-in that loads numeric badges via AJAX. Use it to show counts next to side navigation menu entries, Region Display Selector tabs, or page elements with an HTML ID.
 
 <p align="center">
-  <img src="manual-install/docs/images/OracleApex-Label-Count-AJAX.gif" width="350" alt="Count Badges demo">
+  <img src="docs/images/OracleApex-Label-Count-AJAX.gif" width="350" alt="Count Badges demo">
 </p>
 
 ## Install
@@ -44,12 +44,12 @@ Give a container element an HTML ID, for example `<span id="orders-label">Orders
 This query shows **7** next to the menu entry and **3** on the region tab.
 
 ```sql
-select cast('orders-menu' as varchar2(30)) as badge_key,
+select 'test-menu' as badge_key,
        7 as badge_count
 from dual
 union all
-select cast('orders-region' as varchar2(30)),
-       3
+select 'test-region' as badge_key,
+       3 as badge_count
 from dual
 ```
 

@@ -2,10 +2,10 @@
 
 [Read in English](README.md)
 
-Count Badges — плагин Dynamic Action, который загружает числовые бейджи через AJAX. Счётчики можно показывать рядом с пунктами бокового меню, вкладками Region Display Selector и элементами страницы с HTML ID.
+Count Badges - плагин Dynamic Action, который загружает числовые бейджи через AJAX. Счётчики можно показывать рядом с пунктами бокового меню, вкладками Region Display Selector и элементами страницы с HTML ID.
 
 <p align="center">
-  <img src="manual-install/docs/images/OracleApex-Label-Count-AJAX.gif" width="350" alt="Демонстрация Count Badges">
+  <img src="docs/images/OracleApex-Label-Count-AJAX.gif" width="350" alt="Демонстрация Count Badges">
 </p>
 
 ## Установка
@@ -44,12 +44,12 @@ Count Badges — плагин Dynamic Action, который загружает 
 Этот запрос покажет **7** рядом с пунктом меню и **3** на вкладке региона.
 
 ```sql
-select cast('orders-menu' as varchar2(30)) as badge_key,
+select 'test-menu' as badge_key,
        7 as badge_count
 from dual
 union all
-select cast('orders-region' as varchar2(30)),
-       3
+select 'test-region' as badge_key,
+       3 as badge_count
 from dual
 ```
 

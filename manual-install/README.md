@@ -1,5 +1,5 @@
 <p align="center">
-	<img src="docs/images/OracleApex-Label-Count-AJAX.gif" width="350" alt="Count Badges demo">
+	<img src="../docs/images/OracleApex-Label-Count-AJAX.gif" width="350" alt="Count Badges demo">
 </p>
 
 # Count Badges for Oracle APEX
@@ -10,12 +10,12 @@ Adds a label with a number next to a ***Navigation Menu*** item or ***Region Dis
 
 ***1. Navigation Menu:***
 <p align="left">
-	<img src="docs/images/1.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="150" title="Example Navigation Menu">
+	<img src="../docs/images/1.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="150" title="Example Navigation Menu">
 </p>
 
 ***2. Region Display Selector:***
 <p align="left">
-	<img src="docs/images/2.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Example Region Display Selector">
+	<img src="../docs/images/2.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Example Region Display Selector">
 </p>
 
 ## Manual installation
@@ -29,7 +29,7 @@ See also the [Word guide](instruction.docx) and the [Count Badges plug-in import
 See [SET_AJAX.sql](example/SET_AJAX.sql).
 
 <p align="center">
-	<img src="docs/images/1.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
+	<img src="../docs/images/1.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
 </p>
 
 :exclamation: **Point:** ***"On Load: After Footer (page template footer)"***
@@ -46,7 +46,7 @@ END;
 ```
 
 <p align="center">
-	<img src="docs/images/2.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="../docs/images/2.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 
@@ -56,7 +56,7 @@ END;
 See [COUNT_TEST.sql](example/COUNT_TEST.sql).
 
 <p align="center">
-	<img src="docs/images/3.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
+	<img src="../docs/images/3.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
 </p>
 
 :exclamation: **Point:** ***"Ajax Callback: Run this application process when requested by a page process"***
@@ -82,7 +82,7 @@ END;
 ```
 
 <p align="center">
-	<img src="docs/images/4.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="../docs/images/4.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 2. Register the Ajax callback in **SET_AJAX**.
@@ -98,7 +98,7 @@ END;
 ```
 
 <p align="center">
-	<img src="docs/images/5.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="../docs/images/5.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 3. Add to **Navigation Menu**
@@ -110,7 +110,7 @@ COUNT_TEST js-three-quarters-loader
 ```
 
 <p align="center">
-	<img src="docs/images/6.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="../docs/images/6.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 4. Add to **Region Display Selector**
@@ -122,7 +122,7 @@ Title of your Region must look like:
 ```
 
 <p align="center">
-	<img src="docs/images/7.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="../docs/images/7.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 ## WARNING
@@ -133,8 +133,8 @@ Do not add the same class to Navigation Menu and Region Display Selector at the 
 
 <table>
 	<tr>
-		<td valign="center" width="49%"><img src="docs/images/Example-Navigation_Menu.gif" title="Navigation Menu Example"></td>
-		<td valign="center" width="49%"><img src="docs/images/Example-Region_Display_Selector.gif" title="Region Display Selector Example"></td>
+		<td valign="center" width="49%"><img src="../docs/images/Example-Navigation_Menu.gif" title="Navigation Menu Example"></td>
+		<td valign="center" width="49%"><img src="../docs/images/Example-Region_Display_Selector.gif" title="Region Display Selector Example"></td>
 	</tr>
 </table>
 
