@@ -1,34 +1,35 @@
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/OracleApex-Label-Count-AJAX.gif" width="350" title="RestCopyFile">
+	<img src="docs/images/OracleApex-Label-Count-AJAX.gif" width="350" alt="Count Badges demo">
 </p>
 
-# OracleAPEX_Label-Count-AJAX
+# Count Badges for Oracle APEX
+
+[Русский](README.ru.md)
 
 Adds a label with a number next to a ***Navigation Menu*** item or ***Region Display Selector*** using **AJAX**.
 
 ***1. Navigation Menu:***
 <p align="left">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/1.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="150" title="Example Navigation Menu">
+	<img src="docs/images/1.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="150" title="Example Navigation Menu">
 </p>
 
 ***2. Region Display Selector:***
 <p align="left">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/2.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Example Region Display Selector">
+	<img src="docs/images/2.%20Examle%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Example Region Display Selector">
 </p>
 
-## Install
+## Manual installation
 
-1. Add\
-**OracleApex-Label-Count-AJAX.js**\
-**OracleApex-Label-Count-AJAX.css**\
-to your application.
+See also the [Word guide](instruction.docx) and the [Count Badges plug-in import file](../dynamic_action_plugin_count_badges.sql).
+
+1. Add [apex-plugin-count-badges.js](apex-plugin-count-badges.js) and [apex-plugin-count-badges.css](apex-plugin-count-badges.css) to your application.
 
 2. Create Application Process
 
-***For Example: SET_AJAX***
+See [SET_AJAX.sql](example/SET_AJAX.sql).
 
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/1.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
+	<img src="docs/images/1.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
 </p>
 
 :exclamation: **Point:** ***"On Load: After Footer (page template footer)"***
@@ -45,17 +46,17 @@ END;
 ```
 
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/2.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="docs/images/2.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 
 ## How to use
 1. Create Application Process (AJAX)
 
-***For Example: COUNT_TEST***
+See [COUNT_TEST.sql](example/COUNT_TEST.sql).
 
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/3.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
+	<img src="docs/images/3.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application process">
 </p>
 
 :exclamation: **Point:** ***"Ajax Callback: Run this application process when requested by a page process"***
@@ -81,10 +82,10 @@ END;
 ```
 
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/4.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="docs/images/4.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
-2. Registry Application Process in **SET_AJAX**
+2. Register the Ajax callback in **SET_AJAX**.
 
 ```
 BEGIN
@@ -97,7 +98,7 @@ END;
 ```
 
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/5.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="docs/images/5.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 3. Add to **Navigation Menu**
@@ -109,7 +110,7 @@ COUNT_TEST js-three-quarters-loader
 ```
 
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/6.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="docs/images/6.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 4. Add to **Region Display Selector**
@@ -121,7 +122,7 @@ Title of your Region must look like:
 ```
 
 <p align="center">
-	<img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/7.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
+	<img src="docs/images/7.%20Count-Label-Oracle-APEX-AJAX.png" width="350" title="Application code">
 </p>
 
 ## WARNING
@@ -132,14 +133,13 @@ Do not add the same class to Navigation Menu and Region Display Selector at the 
 
 <table>
 	<tr>
-		<td valign="center" width="49%"><img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/Example-Navigation_Menu.gif" title="Navigation Menu Example"></td>
-		<td valign="center" width="49%"><img src="https://github.com/Ruslan-Shevyrev/MediaFilesToGitHub/blob/master/OracleApex-Label-Count-AJAX/media/Example-Region_Display_Selector.gif" title="Region Display Selector Example"></td>
+		<td valign="center" width="49%"><img src="docs/images/Example-Navigation_Menu.gif" title="Navigation Menu Example"></td>
+		<td valign="center" width="49%"><img src="docs/images/Example-Region_Display_Selector.gif" title="Region Display Selector Example"></td>
 	</tr>
 </table>
 
-<table>
-	<tr>
-		<td valign="center" width="49%"><img src="https://github.com/Ruslan-Shevyrev/Ruslan-Shevyrev/blob/main/logoRS/logo_mini.gif" title="logo"></td>
-		<td valign="center" width="49%"><img src="https://github.com/Ruslan-Shevyrev/Ruslan-Shevyrev/blob/main/logoRS/logoRS_FULL.png" title="RuslanShevyrev"></td>
-	</tr>
-</table>
+## Author
+
+<a href="https://github.com/Ruslan-Shevyrev">
+	<img src="https://github.com/Ruslan-Shevyrev/ruslan-shevyrev/blob/main/logo/ruslan-shevyrev-logo-signature-transparent.svg" width="260" alt="Ruslan Shevyrev on GitHub">
+</a>
