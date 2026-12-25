@@ -205,7 +205,7 @@ wwv_flow_imp_shared.create_plugin(
 ,p_standard_attributes=>'ONLOAD:WAIT_FOR_RESULT:STOP_EXECUTION_ON_ERROR'
 ,p_substitute_attributes=>true
 ,p_help_text=>'Displays numeric badges in the Navigation Menu and Region Display Selector.'
-,p_version_identifier=>'1.1.2'
+,p_version_identifier=>'1.0.0'
 ,p_about_url=>'https://github.com/Ruslan-Shevyrev/apex-plugin-count-badges'
 ,p_files_version=>2461400111211
 );
